@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'css/style.css'%}">
+</head>
+
+<body>
+    <header>
+        <div class="header-content container">
+            <label class="logo" for=""> myproject </label>
+            <ul class="nav-bar">
+                <li>Docs</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <hr>
+    </header>
+    <section>
+        <div class="container intro">
+            <p class="subpagecounter"> - 001 / HELLO WORLD </p>
+            <h1 class="first-text">This is my first Django <span>project. </span> </h1>
+            <p>
+                A clean, fast and reliable web application powered by Python and Django - the framework built for
+                dvelopers
+                who care about craft.
+            </p>
+        </div>
+        <div class="container stack">
+            <hr>
+            <p>STACK</p>
+            <hr>
+        </div>
+        <div>
+            <hr>
+            <div class="lang-div">
+                <div class="lang-info">
+                    <p class="lang-title">LANGUAGE</p>
+                    <h2>Python</h2>
+                    <p class="lang-version">v3.12</p>
+                </div>
+                <div class="lang-info">
+                    <p class="lang-title">FRAMEWORK</p>
+                    <h2>Django</h2>
+                    <p class="lang-version">v5.0</p>
+                </div>
+                <div class="lang-info">
+                    <p class="lang-title">STATUS</p>
+                    <h2>Live</h2>
+                    <p class="lang-version">Running on port 8000</p>
+                </div>
+            </div>
+            <hr>
+        </div>
+        <div class="container second">
+            <p class="subpagecounter2"> - 002 / WHY DJANGO</p>
+            <div class="why-django-div">
+                <div class="why-django-tr">
+                    <div class="why-django-td">
+                        <span>01</span>
+                        <div>
+                            <h3>Batteries included</h3>
+                            <p>
+                                Everything you need ships with Django - auth, ORM, admin and more.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="why-django-td">
+                        <span>02</span>
+                        <div>
+                            <h3>Secured by default</h3>
+                            <p>
+                                Protection against XSS, CSRF, SQL injection and clickjacking built in.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-django-tr">
+
+                    <div class="why-django-td">
+                        <span>03</span>
+                        <div>
+                            <h3>Scales effortlessly</h3>
+                            <p>
+                                Powers Instagram, Pinterest and Disqus. Ready when you are.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="why-django-td">
+                        <span>04</span>
+                        <div>
+                            <h3>Rapid development</h3>
+                            <p>
+                                Go from idea to production in hours, not days
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Ready to build -->
+        <div class="ready-div container">
+            <div class="ready-text">
+                <h4>Ready to build?</h4>
+                <p>Start your Django journey today.</p>
+            </div>
+            <button>Get started </button>
+        </div>
+    </section>
+    <footer>
+        <hr>
+        <div class="container">
+            <label class="logo" for="">myproject</label>
+            <p>localhost:8000 . 2026</p>
+        </div>
+    </footer>
+</body>
+
+</html>
